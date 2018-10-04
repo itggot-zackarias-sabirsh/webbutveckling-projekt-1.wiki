@@ -1,3 +1,15 @@
+#### 2018-10-04
+
+*Vad gick bra? 
+Vi fick mycket gjort, vi arbetade med about-sidan och dess layout. Vi blev nästan klara.
+
+*Problem? 
+ Vi hade lite problem med layouten, men det löste sig.
+
+*Vad ska vi göra nästa gång? 
+Vi ska avlsuta about-sidan, och sedan arbeta med merch-sidan.
+
+
 #### 2018-09-20
 
 *Vad gick bra? 
