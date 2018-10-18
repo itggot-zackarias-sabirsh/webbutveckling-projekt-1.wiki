@@ -1,3 +1,16 @@
+#### 2018-10-18
+
+*Vad gick bra? 
+Vi blev helt klara med merch sidan. Vi blev nöjda med resultatet.
+
+*Problem? 
+Inga större problem. Vi hade lite svårt att komma på vad vi skulle göra den här lektionen då vi redan var relativt nöjda. Vi fick sedan en massa inspiration och förändrade och lade till mycket.
+
+*Vad ska vi göra nästa gång? 
+Arbeta med feedback.
+
+
+
 #### 2018-10-11
 
 *Vad gick bra? 
